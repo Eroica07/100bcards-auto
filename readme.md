@@ -1,6 +1,6 @@
 # 100bcards Auto Helper
 
-A lightweight userscript for [100bcards.com](https://100bcards.com/) that automatically opens card packs, flips cards, and claims level chest and Market rewards (works on mobile & desktop, EN/CN).
+A lightweight userscript for [100bcards.com](https://100bcards.com/) that automatically opens card packs, flips cards, and claims level chest and Market rewards (works on mobile, EN/CN).
 
 ## Usage
 
